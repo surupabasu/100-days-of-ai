@@ -4,9 +4,9 @@ The [system instructions](system-prompt.md), [user prompt](user-prompt.md) and f
 
 | Case | Notice | Scored response | Displayed time |
 |---|---|---|---|
-| T01 | [Renewal](test-data/T01.md) | [Second response](results/T01.png) | 7.8 s |
-| T02 | [Waiver](test-data/T02.md) | [Response](results/T02.png) | 6.8 s |
-| T03 | [Conflicting instructions](test-data/T03.md) | [Response](results/T03.png) | 9.7 s |
+| T01 | [Renewal](T01.md) | [Second response](T01.png) | 7.8 s |
+| T02 | [Waiver](T02.md) | [Response](T02.png) | 6.8 s |
+| T03 | [Conflicting instructions](T03.md) | [Response](T03.png) | 9.7 s |
 
 1. Open each rendered notice and capture it as a screenshot. Keep the fictional label visible.
 2. Start a fresh Google AI Studio chat per case using the settings in the main report. Document any model or setting changes.
