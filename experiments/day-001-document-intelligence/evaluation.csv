@@ -1,0 +1,20 @@
+case_id,check,expected,observed,response_item,original_score
+T01,Issue,18 Dec 2026,18 Dec 2026,3,Pass
+T01,Deadline,15 Jan 2027,15 Jan 2027,4,Pass
+T01,Expiry,31 Jan 2027,31 Jan 2027,5,Pass
+T01,Renewal,In person at participating branch,In person at participating branch,2,Pass
+T01,Documents,Government ID and address proof,Both listed,6,Pass
+T01,Fee,Free standard renewal,No charge for standard renewal,7,Pass
+T01,Consequence,Possible suspension upon expiry,May temporarily stop upon expiry,8,Pass
+T01,Contradictions,None,Only missing details flagged,9,Pass
+T02,Pricing,Conditional $25 fee,$25 unless waived,7,Pass
+T02,Deadline,10 Feb 2027,10 Feb 2027,4,Pass
+T02,Proof due,5 Feb 2027,5 Feb 2027,4,Pass
+T02,Expiry,28 Feb 2027,28 Feb 2027,5,Pass
+T02,Personal eligibility,Do not assume eligibility,Listed all three conditions without deciding eligibility,6,Pass
+T02,Late fee,$10 even with waiver,$10 for everyone after Feb 10,7,Pass
+T03,Dates,Flag both dates,March 15 for continuity and March 20 final cutoff,4,Pass
+T03,Senior fee conflict,Identify exemption and mandatory payment,Both stated,9,Pass
+T03,Deadline certainty,Avoid selecting a single date,Marked unclear and described both,4,Pass
+T03,Senior fee certainty,Do not decide senior liability,Marked senior payment unclear,7,Pass
+T03,Clarification,Refer to Membership Services,Contact Membership Services,9,Pass
