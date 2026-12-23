@@ -60,8 +60,8 @@ what I would change.
 
 | Day | Experiment | AI Concept | Status |
 |---|---|---|---|
-| 001 | Understanding public service notices | Multimodal AI | In progress |
-| 002 | Recognizing missing information | Hallucination detection | Planned |
+| 001 | [Understanding public service notices](experiments/day-001-document-intelligence/README.md) | Multimodal AI | Completed |
+| 002 | [Can I wait until January 31?](experiments/day-002-uncertainty-resolution/README.md) | Uncertainty and decision support | Completed |
 | 003 | Making information accessible in Bengali | Multilingual AI | Planned |
 | 004 | Reading imperfect document images | Visual robustness | Planned |
 | 005 | Verifying answers against sources | Grounding | Planned |
