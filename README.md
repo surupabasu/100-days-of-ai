@@ -1,4 +1,4 @@
-# 100 Days of AI for Public Good
+# 100 Days of AI for All
 
 ### Exploring the intersection of artificial intelligence, human behavior and product design.
 
