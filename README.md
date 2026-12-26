@@ -64,7 +64,7 @@ what I would change.
 | 002 | [Can I wait until January 31?](experiments/day-002-uncertainty-resolution/README.md) | Uncertainty and decision support | Completed |
 | 003 | [Renewal guidance in English and Bengali](experiments/days-003-004-multilingual-decision-support/README.md) | Multilingual AI | Completed |
 | 004 | [Reading blurred and distorted notices](experiments/days-003-004-multilingual-decision-support/README.md) | Visual robustness | Completed |
-| 005 | Verifying answers against sources | Grounding | Planned |
+| 005 | [What does the quotation actually prove?](experiments/day-005-evidence-grounding/README.md) | Grounding | Completed |
 | 006 | Comparing prompting strategies | Prompt engineering | Planned |
 | 007 | Evaluating a document assistant | AI evaluation | Planned |
 
