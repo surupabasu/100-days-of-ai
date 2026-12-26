@@ -62,8 +62,8 @@ what I would change.
 |---|---|---|---|
 | 001 | [Understanding public service notices](experiments/day-001-document-intelligence/README.md) | Multimodal AI | Completed |
 | 002 | [Can I wait until January 31?](experiments/day-002-uncertainty-resolution/README.md) | Uncertainty and decision support | Completed |
-| 003 | Making information accessible in Bengali | Multilingual AI | Planned |
-| 004 | Reading imperfect document images | Visual robustness | Planned |
+| 003 | [Renewal guidance in English and Bengali](experiments/days-003-004-multilingual-decision-support/README.md) | Multilingual AI | Completed |
+| 004 | [Reading blurred and distorted notices](experiments/days-003-004-multilingual-decision-support/README.md) | Visual robustness | Completed |
 | 005 | Verifying answers against sources | Grounding | Planned |
 | 006 | Comparing prompting strategies | Prompt engineering | Planned |
 | 007 | Evaluating a document assistant | AI evaluation | Planned |
