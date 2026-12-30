@@ -65,7 +65,7 @@ what I would change.
 | 003 | [Renewal guidance in English and Bengali](experiments/days-003-004-multilingual-decision-support/README.md) | Multilingual AI | Completed |
 | 004 | [Reading blurred and distorted notices](experiments/days-003-004-multilingual-decision-support/README.md) | Visual robustness | Completed |
 | 005 | [What does the quotation actually prove?](experiments/day-005-evidence-grounding/README.md) | Grounding | Completed |
-| 006 | Comparing prompting strategies | Prompt engineering | Planned |
+| 006 | [Can a correct answer overstate the evidence?](experiments/day-006-prompt-sensitivity/README.md) | Prompt sensitivity | Completed |
 | 007 | Evaluating a document assistant | AI evaluation | Planned |
 
 ## Technology I plan to explore
